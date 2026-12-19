@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <title>parlorr — gallery</title>
+    <meta name="description" content="parlorr gallery" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Courier+Prime&family=IBM+Plex+Mono&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/i18n.js" defer></script>
+  </head>
+  <body class="page-gallery">
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" data-lang="ru">RU</button>
+      <button type="button" data-lang="en">EN</button>
+    </div>
+
+    <a class="brand-logo" href="index.html" aria-label="parlorr">
+      <!-- Replace the wordmark with assets/logo.svg when the file is ready. -->
+      <span class="brand-wordmark">parlorr</span>
+    </a>
+
+    <main class="gallery-stage">
+      <h1 class="gallery-title" data-i18n="gallery"></h1>
+      <!-- Photos and videos will be added here later. -->
+      <div class="gallery-grid" data-gallery></div>
+    </main>
+
+    <script src="js/config.js" defer></script>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
