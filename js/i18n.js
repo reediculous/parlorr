@@ -78,6 +78,21 @@ function applyLanguage(lang) {
   document.title = document.body.classList.contains("page-gallery")
     ? copy.galleryTitle
     : copy.homeTitle;
+
+  syncLanguageLinks(lang);
+}
+
+function syncLanguageLinks(lang) {
+  document.querySelectorAll("a[href]").forEach((link) => {
+    const href = link.getAttribute("href");
+    if (!href || href.startsWith("http") || href.startsWith("mailto:") || href === "#") {
+      return;
+    }
+
+    const url = new URL(href, window.location.href);
+    url.searchParams.set("lang", lang);
+    link.setAttribute("href", url.pathname.split("/").pop() + url.search);
+  });
 }
 
 function setLanguage(lang) {
